@@ -19,6 +19,8 @@ with C.A. Lin and W. B. Haskell.
 
 How well does certainty-equivalent (CE) control perform for a finite-horizon stochastic inventory system with endogenous pricing and replenishment decisions? Can CE control be improved in terms of computational efficiency and policy performance? How do these improvements compare with existing variants of CE control in the literature?
 
+## Publications
+
 ### [Causal Effect of Prolonged Continuous Renal Replacement Therapy on Mortality of Patients in the ICU: A Retrospective Cohort Study](https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001886)
 with R. Yang, T. Shi, J. Ma, H. Zhao and G. Kong. *PLOS Digital Health*. [\[GitHub\]](https://github.com/tianyu-li-dev/prolonged-crrt)
 
